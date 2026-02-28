@@ -1,0 +1,11 @@
+{
+  "task_id": "mod_ofdm_subcarriers",
+  "category": "modulation",
+  "task_type": "code_generation",
+  "difficulty": "medium",
+  "prompt": "Write a Python script that calculates the number of data subcarriers, pilot subcarriers, and total used subcarriers for an OFDM system with 64-point FFT, following 802.11a specifications. In 802.11a: 48 data subcarriers, 4 pilot subcarriers, 12 unused (guard + DC). Print the results as 'Data: 48, Pilot: 4, Null: 12, Total Used: 52'.",
+  "expected_answer": {
+    "code_output": "Data: 48, Pilot: 4, Null: 12, Total Used: 52"
+  },
+  "tags": ["ofdm", "subcarriers", "802.11a", "fft"]
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": "std_mimo_capacity",
+  "category": "standards",
+  "task_type": "math_problem",
+  "difficulty": "hard",
+  "prompt": "For a 4x4 MIMO system with equal power allocation and SNR of 20 dB per receive antenna, calculate the theoretical capacity in bits/s/Hz assuming independent Rayleigh fading channels. Use the simplified formula for equal power allocation: C = sum over min(Nt,Nr) of log2(1 + SNR_linear/Nt * lambda_i), where lambda_i are the eigenvalues. Assume ideal conditions where all 4 eigenvalues equal 1 (identity channel matrix). Capacity = Nt * log2(1 + SNR_linear / Nt).",
+  "expected_answer": {
+    "numeric_value": 27.86,
+    "unit": "bits/s/Hz",
+    "tolerance_percent": 3
+  },
+  "tags": ["mimo", "capacity", "eigenvalue", "4x4"]
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "lb_code_calculator",
+  "category": "link_budget",
+  "task_type": "code_generation",
+  "difficulty": "medium",
+  "prompt": "Write a Python function `link_budget(pt_dbm, gt_dbi, gr_dbi, fspl_db, losses_db)` that calculates the received power in dBm. The formula is: Pr = Pt + Gt + Gr - FSPL - Losses. Print the result rounded to 1 decimal place when called with pt_dbm=43, gt_dbi=18, gr_dbi=0, fspl_db=145, losses_db=12.",
+  "expected_answer": {
+    "code_output": "-96.0"
+  },
+  "tags": ["link_budget", "code", "calculator"]
+}

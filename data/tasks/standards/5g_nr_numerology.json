@@ -1,0 +1,11 @@
+{
+  "task_id": "std_5g_numerology",
+  "category": "standards",
+  "task_type": "text_qa",
+  "difficulty": "medium",
+  "prompt": "Describe the 5G NR numerology system defined in 3GPP Release 15. For each subcarrier spacing (15, 30, 60, 120, 240 kHz), provide the corresponding numerology index (mu), the number of slots per subframe, the slot duration, and the cyclic prefix type. Explain why multiple numerologies are needed.",
+  "expected_answer": {
+    "keywords": ["numerology", "subcarrier spacing", "mu", "slot", "subframe", "cyclic prefix", "normal", "extended", "15 kHz", "30 kHz", "60 kHz", "120 kHz", "240 kHz", "flexibility", "latency", "bandwidth"]
+  },
+  "tags": ["5g_nr", "numerology", "3gpp", "release_15"]
+}

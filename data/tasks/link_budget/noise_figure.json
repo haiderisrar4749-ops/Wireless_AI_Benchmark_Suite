@@ -1,0 +1,13 @@
+{
+  "task_id": "lb_noise_figure",
+  "category": "link_budget",
+  "task_type": "math_problem",
+  "difficulty": "medium",
+  "prompt": "A receiver chain consists of three stages in series: an LNA with gain 15 dB and noise figure 1.5 dB, a mixer with gain -6 dB (loss) and noise figure 8 dB, and an IF amplifier with gain 30 dB and noise figure 3 dB. Calculate the overall system noise figure in dB using Friis' formula for noise figure: F_total = F1 + (F2-1)/G1 + (F3-1)/(G1*G2). Note: Convert dB values to linear for calculation.",
+  "expected_answer": {
+    "numeric_value": 2.17,
+    "unit": "dB",
+    "tolerance_percent": 5
+  },
+  "tags": ["noise_figure", "friis", "receiver_chain", "lna"]
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "std_wifi6_features",
+  "category": "standards",
+  "task_type": "text_qa",
+  "difficulty": "easy",
+  "prompt": "List and briefly explain the key features introduced in IEEE 802.11ax (Wi-Fi 6) that improve performance in dense environments compared to 802.11ac (Wi-Fi 5).",
+  "expected_answer": {
+    "keywords": ["OFDMA", "MU-MIMO", "1024-QAM", "TWT", "target wake time", "BSS coloring", "spatial reuse", "dense", "efficiency", "uplink"]
+  },
+  "tags": ["wifi6", "802.11ax", "ieee", "ofdma"]
+}

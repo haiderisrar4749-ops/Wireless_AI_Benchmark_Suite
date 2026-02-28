@@ -1,0 +1,13 @@
+{
+  "task_id": "rf_prop_log_distance",
+  "category": "rf_propagation",
+  "task_type": "math_problem",
+  "difficulty": "medium",
+  "prompt": "Using the Log-Distance Path Loss model, calculate the path loss in dB at a distance of 500 meters. The path loss exponent (n) is 3.5, the reference distance (d0) is 1 meter, and the path loss at the reference distance PL(d0) is 40 dB. Use the formula: PL(d) = PL(d0) + 10*n*log10(d/d0).",
+  "expected_answer": {
+    "numeric_value": 134.45,
+    "unit": "dB",
+    "tolerance_percent": 2
+  },
+  "tags": ["log_distance", "path_loss", "propagation_model"]
+}

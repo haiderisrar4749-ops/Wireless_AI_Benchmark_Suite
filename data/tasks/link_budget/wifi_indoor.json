@@ -1,0 +1,13 @@
+{
+  "task_id": "lb_wifi_indoor",
+  "category": "link_budget",
+  "task_type": "math_problem",
+  "difficulty": "easy",
+  "prompt": "Calculate the maximum allowable path loss (MAPL) for an indoor Wi-Fi link at 5 GHz with the following parameters: Access point transmit power = 20 dBm, AP antenna gain = 3 dBi, Client antenna gain = 0 dBi, Required receiver sensitivity = -75 dBm, Fade margin = 10 dB. MAPL = Pt + Gt + Gr - Sensitivity - FadeMargin.",
+  "expected_answer": {
+    "numeric_value": 88,
+    "unit": "dB",
+    "tolerance_percent": 1
+  },
+  "tags": ["wifi", "indoor", "mapl", "5ghz"]
+}

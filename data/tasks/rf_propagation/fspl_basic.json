@@ -1,0 +1,13 @@
+{
+  "task_id": "rf_prop_fspl_basic",
+  "category": "rf_propagation",
+  "task_type": "math_problem",
+  "difficulty": "easy",
+  "prompt": "Calculate the Free Space Path Loss (FSPL) in dB for a wireless link operating at 2.4 GHz over a distance of 100 meters. Use the formula FSPL(dB) = 20*log10(d) + 20*log10(f) + 20*log10(4*pi/c), where d is in meters, f is in Hz, and c is the speed of light (3e8 m/s).",
+  "expected_answer": {
+    "numeric_value": 80.0,
+    "unit": "dB",
+    "tolerance_percent": 2
+  },
+  "tags": ["fspl", "path_loss", "2.4ghz"]
+}

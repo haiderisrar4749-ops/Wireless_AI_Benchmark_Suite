@@ -1,0 +1,11 @@
+{
+  "task_id": "rf_prop_rain_atten",
+  "category": "rf_propagation",
+  "task_type": "text_qa",
+  "difficulty": "medium",
+  "prompt": "Explain how rain attenuation affects wireless signals at frequencies above 10 GHz. What is the ITU-R P.838 model, and why does rain attenuation become significant for Ka-band satellite communications? Include the key factors that influence rain attenuation.",
+  "expected_answer": {
+    "keywords": ["absorption", "scattering", "raindrop", "frequency", "rain rate", "polarization", "Ka-band", "ITU-R", "specific attenuation", "path length"]
+  },
+  "tags": ["rain_attenuation", "itu", "satellite", "ka_band"]
+}

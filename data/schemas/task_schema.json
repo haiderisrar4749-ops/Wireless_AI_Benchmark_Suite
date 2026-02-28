@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BenchmarkTask",
+  "description": "Schema for wireless AI benchmark tasks",
+  "type": "object",
+  "required": ["task_id", "category", "task_type", "difficulty", "prompt", "expected_answer"],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "Unique identifier for the task"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["rf_propagation", "link_budget", "modulation", "standards"]
+    },
+    "task_type": {
+      "type": "string",
+      "enum": ["math_problem", "code_generation", "text_qa", "multi_part"]
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"]
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 10,
+      "description": "The question or task prompt presented to the model"
+    },
+    "expected_answer": {
+      "oneOf": [
+        {
+          "type": "object",
+          "description": "Structured expected answer",
+          "properties": {
+            "numeric_value": { "type": "number" },
+            "unit": { "type": "string" },
+            "tolerance_percent": { "type": "number", "default": 5 },
+            "code_output": { "type": "string" },
+            "keywords": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "parts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "part_id": { "type": "string" },
+                  "numeric_value": { "type": "number" },
+                  "unit": { "type": "string" },
+                  "tolerance_percent": { "type": "number" },
+                  "keywords": {
+                    "type": "array",
+                    "items": { "type": "string" }
+                  },
+                  "code_output": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        { "type": "string" },
+        { "type": "number" }
+      ]
+    },
+    "context": {
+      "type": "string",
+      "description": "Additional context or reference material"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Arbitrary metadata"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "rf_prop_friis",
+  "category": "rf_propagation",
+  "task_type": "code_generation",
+  "difficulty": "easy",
+  "prompt": "Write a Python function called `friis_received_power(pt_dbm, gt_dbi, gr_dbi, freq_hz, distance_m)` that calculates the received power in dBm using the Friis transmission equation. The function should use the formula: Pr(dBm) = Pt(dBm) + Gt(dBi) + Gr(dBi) - FSPL(dB), where FSPL = 20*log10(d) + 20*log10(f) + 20*log10(4*pi/c). Print the result rounded to 2 decimal places when called with pt_dbm=30, gt_dbi=10, gr_dbi=5, freq_hz=900e6, distance_m=1000.",
+  "expected_answer": {
+    "code_output": "-46.53"
+  },
+  "tags": ["friis", "code", "received_power"]
+}

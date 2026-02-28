@@ -1,0 +1,13 @@
+{
+  "task_id": "std_lte_throughput",
+  "category": "standards",
+  "task_type": "math_problem",
+  "difficulty": "medium",
+  "prompt": "Calculate the theoretical peak downlink throughput in Mbps for LTE Category 4 with the following parameters: 20 MHz bandwidth (100 resource blocks), 2x2 MIMO (2 spatial streams), 64-QAM modulation (6 bits/symbol), code rate 0.93, 7 OFDM symbols per slot, 2 slots per subframe (1 ms), 12 subcarriers per resource block. Peak throughput = num_RBs * subcarriers_per_RB * symbols_per_subframe * bits_per_symbol * code_rate * MIMO_layers / subframe_duration.",
+  "expected_answer": {
+    "numeric_value": 150.75,
+    "unit": "Mbps",
+    "tolerance_percent": 5
+  },
+  "tags": ["lte", "throughput", "3gpp", "category4"]
+}

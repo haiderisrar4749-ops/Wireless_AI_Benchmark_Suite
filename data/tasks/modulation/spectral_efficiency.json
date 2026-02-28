@@ -1,0 +1,13 @@
+{
+  "task_id": "mod_spectral_eff",
+  "category": "modulation",
+  "task_type": "math_problem",
+  "difficulty": "easy",
+  "prompt": "Calculate the spectral efficiency in bits/s/Hz for 64-QAM modulation with a code rate of 3/4. Spectral efficiency = log2(M) * code_rate, where M is the modulation order.",
+  "expected_answer": {
+    "numeric_value": 4.5,
+    "unit": "bits/s/Hz",
+    "tolerance_percent": 1
+  },
+  "tags": ["qam", "spectral_efficiency", "code_rate"]
+}

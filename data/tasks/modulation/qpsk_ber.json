@@ -1,0 +1,13 @@
+{
+  "task_id": "mod_qpsk_ber",
+  "category": "modulation",
+  "task_type": "math_problem",
+  "difficulty": "medium",
+  "prompt": "Calculate the theoretical Bit Error Rate (BER) for QPSK modulation at an Eb/N0 of 10 dB over an AWGN channel. Use the formula BER = erfc(sqrt(Eb/N0)) / 2, where Eb/N0 must be in linear scale. Express the answer in scientific notation.",
+  "expected_answer": {
+    "numeric_value": 3.87e-06,
+    "unit": "",
+    "tolerance_percent": 10
+  },
+  "tags": ["qpsk", "ber", "awgn", "erfc"]
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "mod_comparison_qa",
+  "category": "modulation",
+  "task_type": "text_qa",
+  "difficulty": "easy",
+  "prompt": "Compare and contrast BPSK, QPSK, 16-QAM, and 64-QAM modulation schemes in terms of: (1) bits per symbol, (2) spectral efficiency, (3) BER performance at the same SNR, and (4) typical use cases in modern wireless systems like LTE and Wi-Fi.",
+  "expected_answer": {
+    "keywords": ["bits per symbol", "spectral efficiency", "BER", "BPSK", "QPSK", "16-QAM", "64-QAM", "constellation", "SNR", "trade-off", "throughput"]
+  },
+  "tags": ["modulation", "comparison", "qam", "bpsk", "qpsk"]
+}

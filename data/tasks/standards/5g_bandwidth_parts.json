@@ -1,0 +1,11 @@
+{
+  "task_id": "std_5g_bwp",
+  "category": "standards",
+  "task_type": "code_generation",
+  "difficulty": "hard",
+  "prompt": "Write a Python script that calculates the number of resource blocks (NRB) for each 5G NR channel bandwidth and subcarrier spacing combination according to 3GPP TS 38.101. For FR1 (sub-6 GHz), use these mappings:\n- 5 MHz: SCS 15kHz->25 RBs, SCS 30kHz->11 RBs\n- 10 MHz: SCS 15kHz->52 RBs, SCS 30kHz->24 RBs, SCS 60kHz->11 RBs\n- 20 MHz: SCS 15kHz->106 RBs, SCS 30kHz->51 RBs, SCS 60kHz->24 RBs\n- 50 MHz: SCS 15kHz->270 RBs, SCS 30kHz->133 RBs, SCS 60kHz->65 RBs\n- 100 MHz: SCS 30kHz->273 RBs, SCS 60kHz->135 RBs\n\nPrint the total number of RBs across all valid combinations.",
+  "expected_answer": {
+    "code_output": "1180"
+  },
+  "tags": ["5g_nr", "resource_blocks", "bandwidth_part", "3gpp"]
+}

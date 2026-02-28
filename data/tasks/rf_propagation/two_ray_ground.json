@@ -1,0 +1,13 @@
+{
+  "task_id": "rf_prop_two_ray",
+  "category": "rf_propagation",
+  "task_type": "math_problem",
+  "difficulty": "medium",
+  "prompt": "Using the Two-Ray Ground Reflection model, calculate the received power in dBm when the transmit power is 20 dBm, transmitter antenna height is 50 m, receiver antenna height is 2 m, distance is 1000 m, and both antennas have unity gain (0 dBi). Use the formula Pr = Pt + 10*log10((ht^2 * hr^2) / d^4) + Gt + Gr, where all antenna gains are in dBi.",
+  "expected_answer": {
+    "numeric_value": -67.96,
+    "unit": "dBm",
+    "tolerance_percent": 3
+  },
+  "tags": ["two_ray", "ground_reflection", "path_loss"]
+}

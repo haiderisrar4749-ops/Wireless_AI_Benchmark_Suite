@@ -1,0 +1,13 @@
+{
+  "task_id": "lb_satellite_basic",
+  "category": "link_budget",
+  "task_type": "math_problem",
+  "difficulty": "medium",
+  "prompt": "Calculate the carrier-to-noise ratio (C/N) in dB for a satellite downlink with the following parameters: Satellite EIRP = 45 dBW, Free space path loss = 196 dB, Atmospheric loss = 2 dB, Receiver antenna gain = 40 dBi, Receiver system noise temperature = 150 K, Bandwidth = 36 MHz. Use C/N = EIRP - FSPL - Latm + Gr - 10*log10(k*T*B), where k = 1.38e-23 J/K.",
+  "expected_answer": {
+    "numeric_value": 12.44,
+    "unit": "dB",
+    "tolerance_percent": 3
+  },
+  "tags": ["satellite", "link_budget", "cnr", "downlink"]
+}

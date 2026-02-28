@@ -1,0 +1,16 @@
+{
+  "task_id": "lb_cellular_uplink",
+  "category": "link_budget",
+  "task_type": "multi_part",
+  "difficulty": "hard",
+  "prompt": "Perform a link budget analysis for an LTE uplink with the following parameters:\n- UE transmit power: 23 dBm\n- UE antenna gain: 0 dBi\n- Body loss: 3 dB\n- Path loss (urban macro at 2 km, 1800 MHz): 138 dB\n- Shadow fading margin: 8 dB\n- Penetration loss (indoor): 15 dB\n- eNodeB antenna gain: 18 dBi\n- Cable/connector loss: 2 dB\n- eNodeB noise figure: 3 dB\n- Thermal noise density: -174 dBm/Hz\n- Channel bandwidth: 10 MHz (50 PRBs, 180 kHz each = 9 MHz effective)\n\n(a) Calculate the total path loss including all margins and losses in dB.\n(b) Calculate the received signal power at the eNodeB in dBm.\n(c) Calculate the receiver noise floor in dBm for the 9 MHz effective bandwidth.\n(d) Calculate the SNR in dB at the eNodeB receiver.",
+  "expected_answer": {
+    "parts": [
+      {"part_id": "a", "numeric_value": 166, "unit": "dB", "tolerance_percent": 2},
+      {"part_id": "b", "numeric_value": -125, "unit": "dBm", "tolerance_percent": 3},
+      {"part_id": "c", "numeric_value": -104.46, "unit": "dBm", "tolerance_percent": 2},
+      {"part_id": "d", "numeric_value": -20.54, "unit": "dB", "tolerance_percent": 5}
+    ]
+  },
+  "tags": ["lte", "uplink", "link_budget", "cellular"]
+}

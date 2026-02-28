@@ -1,0 +1,13 @@
+{
+  "task_id": "mod_shannon_capacity",
+  "category": "modulation",
+  "task_type": "math_problem",
+  "difficulty": "easy",
+  "prompt": "Calculate the Shannon channel capacity in Mbps for a channel with bandwidth 20 MHz and SNR of 15 dB. Use C = B * log2(1 + SNR_linear), where SNR must be converted from dB to linear.",
+  "expected_answer": {
+    "numeric_value": 100.34,
+    "unit": "Mbps",
+    "tolerance_percent": 3
+  },
+  "tags": ["shannon", "capacity", "channel"]
+}
